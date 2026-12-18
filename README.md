@@ -1,4 +1,4 @@
-# IMANexus Pro (`v1.0.3`)
+# IMANexus Pro (`v1.1.1`)
 
 > 面向 AI 智能体与知识工作者的跨平台知识库、云端录音转写、PDF 批注、富文本笔记与多模态深度研究原生 CLI / MCP 工具。
 
@@ -19,6 +19,6 @@
 - **baidu**：https://pan.baidu.com/s/1RWWdBitaNUWrjkVy-v63bg（提取码：`doyk`）
 - **feishu**：https://my.feishu.cn/docx/P97Kdu0YVoxFhzxViBzcCNkxnni
 
-## 更新日志 (`v1.0.3`)
+## 更新日志 (`v1.1.1`)
 
-IMANexus Pro v1.0.3 正式版：提供 macOS（Apple Silicon / Intel）、Linux（x86_64 / ARM64）与 Windows（x64）五平台原生命令行工具包，内置在线版本检查并配套扣子、魔搭社区、腾讯 WorkBuddy 与 WPS 灵犀四套外部生态技能包；全面覆盖知识库与原件管理、免下载云端录音逐字稿与说话人区分、PDF 云端高亮批注、富文本云端笔记与图文离线导出、多知识库流式 RAG 溯源问答、深度研究长报告及本地可视化 Web 控制台，并进一步优化多平台产品文档、控制台界面交互与开箱指引体验。
+IMANexus Pro v1.1.1 正式版：新增一键校验原地自更新（self-update）与 Web 控制台在线版本检测提示；全面升级内置 MCP Server，正式支持标准 Resources（知识库目录树、云端笔记 Markdown、录音逐字稿、PDF 批注只读资源模板）与 4 套高频科研/会议 Prompt 工作流；升级本地 Web 控制台，新增专属「AI 智读与研究工作台」（流式 RAG 溯源问答、录音说话人管理、PDF 云端批注浏览与深度研究/AI 播客面板）并扩展 6 款主流 AI 客户端（Claude Code / Cursor / Windsurf / Antigravity / Codex CLI / Cherry Studio）MCP 一键配置生成；升级批量同步（batch_sync）支持递归目录树保留、SHA-256 内容增量校验、扩展名过滤、Dry-Run 预演与双向无重复增量同步，并增强 Windows 与 Linux 多配置文件浏览器登录态提取体验。
