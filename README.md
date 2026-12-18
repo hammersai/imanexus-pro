@@ -1,4 +1,4 @@
-# IMANexus Pro (`v1.1.1`)
+# IMANexus Pro (`v1.1.2`)
 
 > 面向 AI 智能体与知识工作者的跨平台知识库、云端录音转写、PDF 批注、富文本笔记与多模态深度研究原生 CLI / MCP 工具。
 
@@ -19,6 +19,6 @@
 - **baidu**：https://pan.baidu.com/s/1RWWdBitaNUWrjkVy-v63bg（提取码：`doyk`）
 - **feishu**：https://my.feishu.cn/docx/P97Kdu0YVoxFhzxViBzcCNkxnni
 
-## 更新日志 (`v1.1.1`)
+## 更新日志 (`v1.1.2`)
 
-IMANexus Pro v1.1.1 正式版：新增一键校验原地自更新（self-update）与 Web 控制台在线版本检测提示；全面升级内置 MCP Server，正式支持标准 Resources（知识库目录树、云端笔记 Markdown、录音逐字稿、PDF 批注只读资源模板）与 4 套高频科研/会议 Prompt 工作流；升级本地 Web 控制台，新增专属「AI 智读与研究工作台」（流式 RAG 溯源问答、录音说话人管理、PDF 云端批注浏览与深度研究/AI 播客面板）并扩展 6 款主流 AI 客户端（Claude Code / Cursor / Windsurf / Antigravity / Codex CLI / Cherry Studio）MCP 一键配置生成；升级批量同步（batch_sync）支持递归目录树保留、SHA-256 内容增量校验、扩展名过滤、Dry-Run 预演与双向无重复增量同步，并增强 Windows 与 Linux 多配置文件浏览器登录态提取体验。
+IMANexus Pro v1.1.2 正式版：全面适配最新版 macOS IMA 桌面客户端免扫码会话提取与实时连通性校验，增强多账号会话自动续期稳定性与二次免弹窗复用体验；升级 OpenAPI 知识库多级嵌套子目录完整递归遍历与目录树保留同步；优化本地 Web 控制台双平面在线状态展示、版本检测缓存策略及窄屏文档列表自适应排布。
